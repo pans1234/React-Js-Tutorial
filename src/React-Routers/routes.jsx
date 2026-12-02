@@ -1,6 +1,8 @@
 import { Routes, Route } from 'react-router'
 import NavbarLinks from './navbar'
 import College from './College-Component'
+import Student from './Student-Component'
+import StudentDetails from './Student-Details-Componnet'
 export default function RoutesReact() {
     return (
         <>
@@ -19,12 +21,11 @@ export default function RoutesReact() {
                     <Route path="/Contact" element={<h1>Contact Page Load</h1>} />
                 </Route>
                 <Route path="/College" element={<College />} >
-                    <Route path="" element={<h1>Student Page Load</h1>} />
+                    <Route path="" element={<Student />} />
+                    <Route path="stu-detail/:studentId" element={<StudentDetails />} />
                     <Route path="department" element={<h1>Department Page Load</h1>} />
-                    <Route path="stu-detail" element={<h1>Student Details Page Load</h1>} />
-
                 </Route>
-
+                <Route path="/*" element={<h1>404 Page Not Found</h1>} />
             </Routes>
         </>
     )

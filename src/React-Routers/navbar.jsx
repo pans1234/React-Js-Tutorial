@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link, Outlet } from 'react-router'
 export default function NavbarLinks() {
     return (
         <div>
@@ -16,6 +16,7 @@ export default function NavbarLinks() {
                     <Link to="/College">College</Link>
                 </li>
             </ul>
+            <Outlet />
         </div>
     )
 }

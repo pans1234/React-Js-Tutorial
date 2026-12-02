@@ -14,13 +14,13 @@ export default function College() {
                     3. i dont want first College Route Open and then Clicking on whic Studnet open i want by defaut open Studnet route
                     4. use just Index word in the route and remove the path from it */}
                 <li>
-                    <Link index="true" to="">Student</Link>
-                </li>
-                <li>
-                    <Link to="department">Departent</Link>
+                    <Link index="true" to="">Student List</Link>
                 </li>
                 <li>
                     <Link to="stu-detail">Students Details</Link>
+                </li>
+                <li>
+                    <Link to="department">Departent</Link>
                 </li>
             </ul>
             <button><Link to="/">Go Back To Home</Link></button>
