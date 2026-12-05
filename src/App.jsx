@@ -42,6 +42,7 @@ import ValidationFormAdvanced from './Validations-Form/Advanced-Validation/forms
 import UseReducerHooks from './Hooks-Understanding/useReducer-alternate-state'
 import ParentFunctionLazyLoad from './React-Advance-Concepts/Lazy-loadig-parent'
 import UseAPIParentFunc from './useAPI/useAPI-Parent'
+import ColorMixtureParent from './color_mixture_code/color-mixture-parent'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -110,7 +111,8 @@ function App() {
       {/* <ValidationFormAdvanced /> */}
       {/* <UseReducerHooks /> */}
       {/* <ParentFunctionLazyLoad /> */}
-      <UseAPIParentFunc />
+      {/* <UseAPIParentFunc /> */}
+      <ColorMixtureParent />
     </div>
   )
 }
