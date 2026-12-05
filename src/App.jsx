@@ -39,6 +39,7 @@ import ReactRouterParent from './React-Routers/react-router-parent'
 import Crud_Main from './crud_app_route/crud_main'
 import VlidationForm from './Validations-Form/validation-forms'
 import ValidationFormAdvanced from './Validations-Form/Advanced-Validation/forms-html'
+import UseReducerHooks from './Hooks-Understanding/useReducer-alternate-state'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -104,7 +105,8 @@ function App() {
       {/* <ReactRouterParent /> */}
       {/* <Crud_Main /> */}
       {/* <VlidationForm /> */}
-      <ValidationFormAdvanced />
+      {/* <ValidationFormAdvanced /> */}
+      <UseReducerHooks />
     </div>
   )
 }
