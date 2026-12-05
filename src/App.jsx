@@ -38,6 +38,7 @@ import ParentContextAPI from './Context-Api-Understand/Parent-context'
 import ReactRouterParent from './React-Routers/react-router-parent'
 import Crud_Main from './crud_app_route/crud_main'
 import VlidationForm from './Validations-Form/validation-forms'
+import ValidationFormAdvanced from './Validations-Form/Advanced-Validation/forms-html'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -102,7 +103,8 @@ function App() {
       {/* <ParentContextAPI /> */}
       {/* <ReactRouterParent /> */}
       {/* <Crud_Main /> */}
-      <VlidationForm />
+      {/* <VlidationForm /> */}
+      <ValidationFormAdvanced />
     </div>
   )
 }
