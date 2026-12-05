@@ -37,6 +37,7 @@ import useToggleHooks from './custom-hooks/useToggle'
 import ParentContextAPI from './Context-Api-Understand/Parent-context'
 import ReactRouterParent from './React-Routers/react-router-parent'
 import Crud_Main from './crud_app_route/crud_main'
+import VlidationForm from './Validations-Form/validation-forms'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -100,7 +101,8 @@ function App() {
 
       {/* <ParentContextAPI /> */}
       {/* <ReactRouterParent /> */}
-      <Crud_Main />
+      {/* <Crud_Main /> */}
+      <VlidationForm />
     </div>
   )
 }
