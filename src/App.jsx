@@ -41,6 +41,7 @@ import VlidationForm from './Validations-Form/validation-forms'
 import ValidationFormAdvanced from './Validations-Form/Advanced-Validation/forms-html'
 import UseReducerHooks from './Hooks-Understanding/useReducer-alternate-state'
 import ParentFunctionLazyLoad from './React-Advance-Concepts/Lazy-loadig-parent'
+import UseAPIParentFunc from './useAPI/useAPI-Parent'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -108,7 +109,8 @@ function App() {
       {/* <VlidationForm /> */}
       {/* <ValidationFormAdvanced /> */}
       {/* <UseReducerHooks /> */}
-      <ParentFunctionLazyLoad />
+      {/* <ParentFunctionLazyLoad /> */}
+      <UseAPIParentFunc />
     </div>
   )
 }
