@@ -40,6 +40,7 @@ import Crud_Main from './crud_app_route/crud_main'
 import VlidationForm from './Validations-Form/validation-forms'
 import ValidationFormAdvanced from './Validations-Form/Advanced-Validation/forms-html'
 import UseReducerHooks from './Hooks-Understanding/useReducer-alternate-state'
+import ParentFunctionLazyLoad from './React-Advance-Concepts/Lazy-loadig-parent'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -106,7 +107,8 @@ function App() {
       {/* <Crud_Main /> */}
       {/* <VlidationForm /> */}
       {/* <ValidationFormAdvanced /> */}
-      <UseReducerHooks />
+      {/* <UseReducerHooks /> */}
+      <ParentFunctionLazyLoad />
     </div>
   )
 }
