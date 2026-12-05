@@ -36,6 +36,7 @@ import UpdateArrayObjects from './Hooks-Understanding/Update-Array-Objects-List'
 import useToggleHooks from './custom-hooks/useToggle'
 import ParentContextAPI from './Context-Api-Understand/Parent-context'
 import ReactRouterParent from './React-Routers/react-router-parent'
+import Crud_Main from './crud_app_route/crud_main'
 function App() {
   const [count, setCount] = useState(0)
   let userObj = [
@@ -50,7 +51,7 @@ function App() {
   const [hideShow, setHideShow] = useToggleHooks()
   return (
     <div>
-      <h1>Logo</h1>
+      {/* <h1>Logo</h1> */}
       {/* <Login />
       <ReactJsxTutorial />
       <VariableInReact />
@@ -98,7 +99,8 @@ function App() {
       } */}
 
       {/* <ParentContextAPI /> */}
-      <ReactRouterParent />
+      {/* <ReactRouterParent /> */}
+      <Crud_Main />
     </div>
   )
 }
